@@ -1,0 +1,1 @@
+export const GLOBAL_COURSE_VALUE = "GLOBAL";
