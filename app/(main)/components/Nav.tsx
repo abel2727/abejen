@@ -39,14 +39,15 @@ function Nav() {
     >
       <nav className="px-4 md:px-10 flex justify-between items-center h-16 bg-white sm:bg-transparent">
         {/* Logo */}
-        <div className="w-10 h-10 md:w-12 md:h-12 bg-transparent">
-          <Link href="/" className="w-full h-full">
+        <div className="h-14 md:h-16 bg-transparent">
+          <Link href="/" className="block h-full">
             <Image
-              src="/images/abejen-logo.png"
-              alt="Abejen Logo"
-              width={1024}
-              height={1024}
-              className="w-full h-full object-contain rounded-md"
+              src="/images/abejen-logo-full.png"
+              alt="Abejen Academy"
+              width={900}
+              height={665}
+              priority
+              className="h-full w-auto object-contain"
             />
           </Link>
         </div>
