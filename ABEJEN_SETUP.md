@@ -61,6 +61,7 @@ AGORA_APP_CERTIFICATE=         # Agora Console → Project → Primary Certifica
 TELEGRAM_BOT_TOKEN=            # from BotFather — keep it secret, never commit it
 TELEGRAM_WEBHOOK_SECRET=       # any long random string (A-Z a-z 0-9 _ -), e.g. from: openssl rand -hex 32
 TELEGRAM_ADMINS_ID=            # comma-separated Telegram user IDs allowed to approve/decline payments
+TELEGRAM_EXTRA_ADMINS_ID=      # optional: more approver IDs, added on top of TELEGRAM_ADMINS_ID
 TELEGRAM_NOTIFICATION_CHANNEL_ID=  # channel/group where payment receipts are posted
 NEXT_PUBLIC_BASE_URL=https://abejen.et   # your real https domain (used for the webhook + registration links)
 # TELEGRAM_BOT_USERNAME=abejen_bot

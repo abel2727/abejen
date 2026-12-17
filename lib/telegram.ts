@@ -27,9 +27,17 @@ export async function tg<T = any>(method: string, payload: Record<string, unknow
 // Payment receipt notifications with ✅ Approve / ❌ Decline buttons
 // ---------------------------------------------------------------------------
 
-/** Telegram user ids allowed to press Approve/Decline (comma-separated TELEGRAM_ADMINS_ID). */
+/**
+ * Telegram user ids allowed to press Approve/Decline: comma-separated TELEGRAM_ADMINS_ID,
+ * plus TELEGRAM_EXTRA_ADMINS_ID for approvers added later without editing the original list.
+ */
 export function telegramAdminIds(): string[] {
-  return (process.env.TELEGRAM_ADMINS_ID ?? "").split(",").map((id) => id.trim()).filter(Boolean);
+  const ids = [process.env.TELEGRAM_ADMINS_ID, process.env.TELEGRAM_EXTRA_ADMINS_ID]
+    .join(",")
+    .split(",")
+    .map((id) => id.trim())
+    .filter(Boolean);
+  return [...new Set(ids)];
 }
 
 export function escapeHtml(text: string) {
