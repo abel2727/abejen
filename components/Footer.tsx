@@ -31,27 +31,24 @@ const Footer = () => {
 
           {/* About Us Section */}
           <div>
-            <h3
-              className="text-lg font-semibold mb-4 text-blue-400 "
-              id="about"
-            >
+            <h3 className="text-lg font-semibold mb-4 text-blue-400 ">
               ABOUT US
             </h3>
             <ul className="space-y-2">
               <li>
-                <div className="text-gray-300 hover:text-white transition-colors">
+                <Link href="/#our-story" className="text-gray-300 hover:text-white transition-colors">
                   Our Story
-                </div>
+                </Link>
               </li>
               <li>
-                <div className="text-gray-300 hover:text-white transition-colors">
+                <Link href="/#our-team" className="text-gray-300 hover:text-white transition-colors">
                   Our Team
-                </div>
+                </Link>
               </li>
               <li>
-                <div className="text-gray-300 hover:text-white transition-colors">
+                <Link href="/#mission-vision" className="text-gray-300 hover:text-white transition-colors">
                   Mission & Vision
-                </div>
+                </Link>
               </li>
             </ul>
           </div>

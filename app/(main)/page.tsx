@@ -1,4 +1,5 @@
 import CourseList from "@/components/CourseList";
+import AboutSection from "@/components/AboutSection";
 import FeatureSection from "@/components/FeatureSection";
 import Footer from "@/components/Footer";
 import "react-multi-carousel/lib/styles.css";
@@ -25,6 +26,9 @@ async function Home() {
 
     {/* feature section */}
       <FeatureSection />
+
+      {/* about section */}
+      <AboutSection />
 
       {/* footer section */}
       <Footer />

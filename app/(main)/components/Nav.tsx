@@ -70,7 +70,7 @@ function Nav() {
             Courses
           </Link>
           <Link
-            href="#about"
+            href="/#about"
             className="font-semibold hover:underline transition-all"
           >
             About us
@@ -160,7 +160,7 @@ function Nav() {
                 Courses
               </Link>
               <Link
-                href="#about"
+                href="/#about"
                 className="font-semibold hover:text-primary-500 transition-colors py-2"
                 onClick={() => setIsMenuOpen(false)}
               >
