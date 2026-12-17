@@ -20,7 +20,7 @@ async function Home() {
       {/* cousrse lists */}
       <SectionFeature/>
       
-    <CourseList className="px-4 md:px-10 bg-gradient-to-br from-amber-50 via-orange-50 to-white"/>
+    <CourseList className="px-4 md:px-10 bg-gradient-to-br from-amber-50 via-orange-50 to-white dark:from-slate-950 dark:via-slate-900 dark:to-slate-900"/>
     {/* testimonials section */}
       <TestimonialSlider />
 

@@ -22,7 +22,7 @@ export default function AboutSection() {
       <div className="mx-auto max-w-7xl space-y-12 md:space-y-16">
         {/* Story */}
         <div id="our-story" className="grid items-center gap-8 scroll-mt-20 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)] lg:gap-14">
-          <div className="mx-auto w-full max-w-sm lg:max-w-none">
+          <div className="mx-auto w-full max-w-sm lg:max-w-none dark:rounded-2xl dark:bg-white dark:p-4">
             <Image
               src="/images/abejen-logo-full.png"
               alt="Abejen Academy — Learn, Excel, Succeed"
@@ -33,8 +33,8 @@ export default function AboutSection() {
           </div>
 
           <div className="space-y-5">
-            <p className="text-sm font-semibold uppercase tracking-wider text-amber-600">About us</p>
-            <h2 id="about-heading" className="text-3xl font-bold leading-tight text-blue-900 md:text-4xl lg:text-5xl">
+            <p className="text-sm font-semibold uppercase tracking-wider text-amber-600 dark:text-amber-400">About us</p>
+            <h2 id="about-heading" className="text-3xl font-bold leading-tight text-blue-900 dark:text-blue-300 md:text-4xl lg:text-5xl">
               About Abejen
             </h2>
             <p className="max-w-[65ch] text-base leading-relaxed text-slate-700 md:text-lg">
@@ -86,14 +86,14 @@ export default function AboutSection() {
             </p>
           </article>
 
-          <article className="space-y-4 rounded-2xl border-2 border-amber-400 bg-amber-50 p-6 text-slate-900 md:p-8">
+          <article className="space-y-4 rounded-2xl border-2 border-amber-400 bg-amber-50 p-6 text-slate-900 dark:bg-amber-950/40 dark:text-slate-100 md:p-8">
             <div className="flex items-center gap-3">
               <span className="flex size-11 items-center justify-center rounded-full bg-blue-900 text-amber-300">
                 <Eye className="size-5" aria-hidden="true" />
               </span>
-              <h3 className="text-2xl font-bold text-blue-900">Our Vision</h3>
+              <h3 className="text-2xl font-bold text-blue-900 dark:text-amber-300">Our Vision</h3>
             </div>
-            <p className="leading-relaxed text-slate-700 md:text-lg">
+            <p className="leading-relaxed text-slate-700 dark:text-slate-200 md:text-lg">
               To become Ethiopia&apos;s leading digital learning platform, transforming education through technology so
               that every student, regardless of location or background, has the support and tools they need to reach
               their full academic potential.

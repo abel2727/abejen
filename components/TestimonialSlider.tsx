@@ -23,7 +23,7 @@ const testimonials: { quote: string; name: string; title: string; image: string 
 export default function TestimonialSlider() {
   if (testimonials.length === 0) return null;
   return (
-    <div className="bg-gradient-to-br from-blue-50 to-purple-50 py-16 px-4 md:px-10">
+    <div className="bg-gradient-to-br from-blue-50 to-purple-50 dark:from-slate-950 dark:to-slate-900 py-16 px-4 md:px-10">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="text-center mb-12">
