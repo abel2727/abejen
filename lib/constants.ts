@@ -1,7 +1,6 @@
 
 
 export const accounts = [
-
     {
         name: "CBE",
         image: "/providers/cbe.png",
@@ -14,7 +13,24 @@ export const accounts = [
         accountHolder: 'Abel Solomon Tadele',
         accountNumber: '09 39 33 99 08',
     },
-
+    {
+        name: "TeleBirr",
+        image: "/providers/telebirr.png",
+        accountHolder: 'Ikram',
+        accountNumber: '09 09 25 53 32',
+    },
+    {
+        name: "TeleBirr",
+        image: "/providers/telebirr.png",
+        accountHolder: 'Hilwa',
+        accountNumber: '09 18 79 31 54',
+    },
+    {
+        name: "TeleBirr",
+        image: "/providers/telebirr.png",
+        accountHolder: 'Emilya',
+        accountNumber: '09 02 36 64 60',
+    },
 ]
 
 

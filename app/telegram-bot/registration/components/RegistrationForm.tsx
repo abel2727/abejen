@@ -426,9 +426,9 @@ export default function RegistrationForm({
                     Complete payment to the account below and upload the payment
                     receipt.
                   </FormDescription>
-                  <div className="space-y-4 flex md:justify-between justify-center md:flex-row flex-col">
+                  <div className="grid gap-4 sm:grid-cols-2">
                     {accounts.map((account) => (
-                      <CardItem key={account.name} {...account} />
+                      <CardItem key={account.accountNumber} {...account} />
                     ))}
                   </div>
                   <FormControl>
