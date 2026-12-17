@@ -6,21 +6,21 @@ const sectionImages = [
     alt: "Smiling Grade 8 students in Abejen Academy uniforms studying in class",
     width: 640,
     height: 480,
-    className: "absolute top-0 left-0 md:left-[30px] w-[180px] rounded-2xl shadow-lg"
+    className: "absolute top-0 left-0 md:left-[30px] w-[180px] md:w-[220px] rounded-2xl shadow-lg"
   },
   {
-    src: "/images/partners/aastu.webp",
-    alt: "Addis ababa science and technology university",
-    width: 320,
-    height: 320,
-    className: "absolute top-2/6 right-0 md:right-[30px] w-[150px] rounded-2xl shadow-lg"
+    src: "/images/grade8-computer-class.webp",
+    alt: "Grade 8 student smiling and pointing at a lesson on a computer in class",
+    width: 518,
+    height: 507,
+    className: "absolute top-2/6 right-0 md:right-[30px] w-[160px] md:w-[200px] rounded-2xl shadow-lg"
   },
   {
-    src: "/images/partners/astu.webp",
-    alt: "Adama science and technology university",
-    width: 204,
-    height: 192,
-    className: "absolute bottom-0 left-0 md:left-[30px] w-[150px] rounded-2xl shadow-lg"
+    src: "/images/grade8-laptop-study.webp",
+    alt: "Grade 8 student taking notes while studying a lesson on a laptop",
+    width: 518,
+    height: 507,
+    className: "absolute bottom-0 left-0 md:left-[30px] w-[160px] md:w-[200px] rounded-2xl shadow-lg"
   }
 ]
 
