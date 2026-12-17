@@ -2,26 +2,20 @@ import Image from "next/image"
 
 const sectionImages = [
   {
-    src: "/images/partners/addis-ababa-gate.webp",
-    alt: "addis ababa university gate",
-    width: 294,
-    height: 220,
-    className: "absolute top-0 left-0 md:left-[30px] w-[180px] rounded-2xl shadow-lg"
+    src: "/images/home/abejen-grade8-1.webp",
+    alt: "Abejen Academy Grade 8 students studying in class, with the Abejen Academy Grade 8 banner",
+    className: "col-span-2",
   },
   {
-    src: "/images/partners/aastu.webp",
-    alt: "Addis ababa science and technology university",
-    width: 320,
-    height: 320,
-    className: "absolute top-2/6 right-0 md:right-[30px] w-[150px] rounded-2xl shadow-lg"
+    src: "/images/home/abejen-grade8-2.webp",
+    alt: "Abejen Academy students smiling in class and studying together in the library",
+    className: "",
   },
   {
-    src: "/images/partners/astu.webp",
-    alt: "Adama science and technology university",
-    width: 204,
-    height: 192,
-    className: "absolute bottom-0 left-0 md:left-[30px] w-[150px] rounded-2xl shadow-lg"
-  }
+    src: "/images/home/abejen-grade8-3.webp",
+    alt: "Grade 8: Learn, Excel, Succeed. A student writing beside Mathematics, Science, Social Studies and English books",
+    className: "",
+  },
 ]
 
 
@@ -36,20 +30,19 @@ export default function SectionFeature() {
               Learn Anything, Anytime, Anywhere
             </p>
             <div className="flex flex-col lg:flex-row gap8 md:gap-48 lg:gap-12">
-            <div className="relative h-[480px] w-full order-2 lg:order-1 mt-4">
-               {sectionImages.map((image, index) => (
+            <div className="grid w-full grid-cols-2 gap-3 md:gap-4 order-2 lg:order-1 mt-4 lg:max-w-2xl self-center">
+              {sectionImages.map((image) => (
                 <Image
-                  key={index}
+                  key={image.src}
                   src={image.src}
                   alt={image.alt}
-                  width={image.width}
-                  height={image.height}
-                  className={image.className}
-                  priority
-
-                  />
+                  width={1400}
+                  height={933}
+                  sizes="(min-width: 1024px) 40vw, 100vw"
+                  className={`${image.className} h-auto w-full rounded-2xl object-cover shadow-lg`}
+                />
               ))}
-              </div>
+            </div>
               <div className="right space-y-6 md:space-y-8 order-1 lg:order-2">
                 <LearningDirections
                   number={1}
